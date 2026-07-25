@@ -1,13 +1,13 @@
 # Gen-AI: Large Language Model Experiments & Workflows
 
-A collection of practical labs and implementations focused on working with Large Language Models (LLMs). This repository covers fundamental and advanced generative AI concepts, ranging from prompt engineering techniques to model fine-tuning and detoxification.
+A collection of practical labs and implementations focused on working with Large Language Models (LLMs). This repository covers fundamental and advanced generative AI concepts, ranging from prompt engineering techniques to model fine-tuning and detoxification(AWS Gen Ai foundation course) .
 
 ## 📂 Repository Structure
 
 The repository currently contains the following practical implementations:
 
 *   **`Lab_1_summarize_dialogue.ipynb`**: An exploration of text generation using the pre-trained `FLAN-T5` model. It covers prompt engineering strategies including zero-shot, one-shot, and few-shot in-context learning to handle dialogue summarization.
-*   **`Lab_3_fine_tune_model_to_detoxify_summaries...`**: Advanced workflow focused on fine-tuning an LLM to neutralize and detoxify generated content summaries for safer production deployment.
+*   **`Lab_3_fine_tune_model_to_detoxify_summaries...`**: Advanced workflow focused on fine-tuning an LLM to neutralize and detoxify generated content summaries for safer production deployment..
 
 ---
 
